@@ -1,0 +1,74 @@
+@use 'ramps';
+
+// LIGHT ONLY — Newsprint has no dark appearance.
+//
+// Obsidian cannot be told that a theme is light-only, so when the app is set to
+// dark it still puts `.theme-dark` on `body`. Every scheme rule in this theme is
+// written against `:is(.theme-light, .theme-dark)`, which keeps the page light in
+// either mode. What is left here are the values Obsidian's own `.theme-dark`
+// block sets that this theme never declares: without them the dark palette
+// leaks through (bright accent colours, inverted mono tokens, a lighten blend on
+// highlights, dark native form controls). Each is pinned to Obsidian's own light
+// value, at the same specificity and later in the cascade.
+
+.theme-dark {
+  color-scheme: light;
+
+  --highlight-mix-blend-mode: darken;
+  --mono-0: white;
+  --mono-100: black;
+  --mono-rgb-0: 255, 255, 255;
+  --mono-rgb-100: 0, 0, 0;
+
+  --color-red: #e93147;
+  --color-red-rgb: 233, 49, 71;
+  --color-orange: #ec7500;
+  --color-orange-rgb: 236, 117, 0;
+  --color-yellow: #e0ac00;
+  --color-yellow-rgb: 224, 172, 0;
+  --color-green: #08b94e;
+  --color-green-rgb: 8, 185, 78;
+  --color-cyan: #00bfbc;
+  --color-cyan-rgb: 0, 191, 188;
+  --color-blue: #086ddd;
+  --color-blue-rgb: 8, 109, 221;
+  --color-purple: #7852ee;
+  --color-purple-rgb: 120, 82, 238;
+  --color-pink: #d53984;
+
+  // Obsidian's light values for these live on `body`, which `.theme-dark`
+  // outranks.
+  --background-modifier-form-field: var(--color-base-00);
+  --interactive-accent: var(--color-accent-1);
+  --interactive-accent-hover: var(--color-accent-2);
+  --raised-mask-background: linear-gradient(to bottom left, white, transparent, white) border-box no-repeat;
+  --blur-background: color-mix(in srgb, var(--background-primary) var(--blur-opacity-s), transparent)
+    linear-gradient(
+      var(--background-primary),
+      color-mix(in srgb, var(--background-primary) var(--blur-opacity-s), transparent)
+    );
+
+  // Obsidian draws the dropdown arrow white in dark mode.
+  .dropdown {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23000' opacity='0.9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' %3E%3Cpath d='m7 15 5 5 5-5'/%3E%3Cpath d='m7 9 5-5 5 5'/%3E%3C/svg%3E"),
+      radial-gradient(ellipse, var(--dropdown-icon-background) 48%, transparent 50%);
+  }
+
+  // Dark mode inverts PDF form fields and `#invert` images to suit a dark page.
+  .pdf-container.mod-themed .annotationLayer .textWidgetAnnotation input,
+  .pdf-container.mod-themed .annotationLayer .textWidgetAnnotation textarea,
+  .internal-embed.image-embed[src$='#invert'] img {
+    filter: none;
+  }
+}
+
+body.theme-dark {
+  --canvas-color: #c0c0c0;
+}
+
+// On mobile Obsidian darkens the three lightest base steps at two-class
+// specificity, which outranks Red Graphite's classic ramp. The Newsprint ramp
+// already matches it and comes later, so only the classic scheme needs this.
+.is-mobile.theme-dark.rg-classic-scheme {
+  @include ramps.linear(1);
+}

@@ -11,7 +11,7 @@
 // These point it at the ink / paper palette. The `:not()` chain mirrors
 // Obsidian's own selector so this matches its specificity and then wins on the
 // leading theme classes; without it the stock rule outranks this.
-.theme-light:not(.rg-classic-scheme) {
+:is(.theme-light, .theme-dark):not(.rg-classic-scheme) {
   .dialog
     .mainContainer
     button.primaryButton:not(.toggle-button):not(.closeButton):not(.clearInputButton) {

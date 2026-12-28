@@ -1,4 +1,4 @@
-.theme-light {
+:is(.theme-light, .theme-dark) {
 
     // --mk-ui-divider: var(--divider-color);
     // --mk-ui-border: var(--background-modifier-border);
@@ -92,5 +92,3 @@
         }
     }
 }
-
-// .theme-dark {}

@@ -11,17 +11,11 @@ body {
     cursor: pointer;
   }
 }
-.theme-light {
+:is(.theme-light, .theme-dark) {
   // Code block borders and background
   --code-block-border-width: 1px;
   --code-block-border-style: solid;
   --code-block-border-color: var(--color-base-40);
-}
-.theme-dark {
-  // Code block borders and background
-  --code-block-border-width: 1px;
-  --code-block-border-style: solid;
-  --code-block-border-color: var(--color-base-95);
 }
 .cm-s-obsidian div.HyperMD-codeblock-bg {
   border-style: var(--code-block-border-style);

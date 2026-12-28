@@ -19,7 +19,7 @@
 // the class that switches it off, and `--newsprint-mottle-opacity` sets how far
 // the paper bleeds through.
 body:not(.disable-newsprint-mottle) {
-  .theme-light:not(.rg-classic-scheme) {
+  :is(.theme-light, .theme-dark):not(.rg-classic-scheme) {
     .markdown-preview-view .markdown-preview-sizer,
     .markdown-source-view.mod-cm6 .cm-content {
       position: relative;

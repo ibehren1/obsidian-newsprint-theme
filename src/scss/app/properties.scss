@@ -22,7 +22,7 @@ body {
     --metadata-input-background-active: var(--background-modifier-hover);
 }
 
-.theme-light {
+:is(.theme-light, .theme-dark) {
 
     .workspace-tab-container {
 
@@ -84,5 +84,3 @@ body {
         }
     }
 }
-
-// .theme-dark {}

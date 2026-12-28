@@ -1,5 +1,5 @@
 /* Add support for [Calendar plugin](https://github.com/liamcain/obsidian-calendar-plugin) */
-.theme-light {
+:is(.theme-light, .theme-dark) {
   #calendar-container {
     --color-background-heading: transparent;
   
@@ -17,24 +17,4 @@
     --color-text-day: var(--nav-item-color);
     --color-text-today: var(--color-accent);
   }  
-}
-
-.theme-dark {
-  #calendar-container {
-    --color-background-heading: transparent;
-  
-    --color-background-day: transparent;
-    --color-background-day-empty: transparent;
-    --color-background-day-active: var(--background-nav-selected);
-    --color-background-day-hover: var(--background-nav-alt);
-  
-    --color-dot: var(--text-nav);
-    --color-arrow: var(--text-nav);
-  
-    --color-text-title: var(--text-faint);
-    --color-text-heading: var(--text-faint);
-
-    --color-text-day: var(--nav-item-color);
-    --color-text-today: var(--color-accent);
-  }   
 }

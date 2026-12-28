@@ -13,9 +13,6 @@ body {
   --tab-outline-width: 0px;
 }
 
-.theme-light {
+:is(.theme-light, .theme-dark) {
   --tab-outline-color: var(--color-base-60); // tab border both horizontal and vertical
-}
-.theme-dark {
-  --tab-outline-color: var(--color-base-95); // tab border both horizontal and vertical
 }

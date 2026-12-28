@@ -1,7 +1,3 @@
-.theme-light {
-  --list-marker-color: var(--color-accent);
-}
-
-.theme-dark {
+:is(.theme-light, .theme-dark) {
   --list-marker-color: var(--color-accent);
 }

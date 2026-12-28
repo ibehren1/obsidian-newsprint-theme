@@ -1,6 +1,6 @@
 @use 'ramps';
 
-.theme-light { 
+:is(.theme-light, .theme-dark) { 
   // Set the values for the variable that gets set from the Style Settings plugin
   // so that when you reset the color in the plugin, it will go back to this:
   --red-graphite-accent-color-h: 2;
