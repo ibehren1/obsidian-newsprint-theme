@@ -1,13 +1,6 @@
-.theme-light {
+:is(.theme-light, .theme-dark) {
   /* Icons */
   --icon-color: var(--color-base-60);
-  --icon-color-hover: var(--color-accent);
-  --icon-color-active: var(--color-accent);
-  --icon-color-focused: var(--color-accent);
-}
-.theme-dark {
-  /* Icons */
-  --icon-color: var(--color-base-140);
   --icon-color-hover: var(--color-accent);
   --icon-color-active: var(--color-accent);
   --icon-color-focused: var(--color-accent);

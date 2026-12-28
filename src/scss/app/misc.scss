@@ -17,9 +17,6 @@
 
 // Vault text color fix, thanks @WAS-D
 // https://github.com/seanwcom/Red-Graphite-for-Obsidian/pull/37
-.theme-light {
-  --vault-profile-color: var(--nav-item-color);
-}
-.theme-dark {
+:is(.theme-light, .theme-dark) {
   --vault-profile-color: var(--nav-item-color);
 }

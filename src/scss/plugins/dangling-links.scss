@@ -1,12 +1,6 @@
 // https://github.com/graydon/obsidian-dangling-links/
-.theme-light {
+:is(.theme-light, .theme-dark) {
   #dangling-links {
     color: var(--color-base-20);
-  }
-}
-
-.theme-dark {
-  #dangling-links {
-    color: var(--color-base-160);
   }
 }

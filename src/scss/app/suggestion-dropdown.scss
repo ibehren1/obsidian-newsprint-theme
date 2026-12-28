@@ -2,7 +2,7 @@
 // .suggestion-container.mod-search-suggestion {
 //   border-color: red;
 // }
-.theme-light {
+:is(.theme-light, .theme-dark) {
   // border between search options and history in dropdown
   .search-suggest-item.mod-group:not(:first-child) {
     border-top: 1px solid var(--color-base-90);

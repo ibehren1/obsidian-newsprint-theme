@@ -22,10 +22,8 @@ overrides that so you can dial how strongly they show.
 Typography is left alone. The theme sets colour and shape; fonts come from
 Red Graphite's Style Settings text fields or from Obsidian's Appearance settings.
 
-**Light mode is the Newsprint scheme. Dark mode is Red Graphite's**, unchanged —
-there is no newsprint dark palette.
-
-![Dark mode, Red Graphite's scheme](screenshots/dark.png)
+**Newsprint is light only.** There is no dark palette: if Obsidian is set to dark
+mode, the theme still renders the light newsprint page.
 
 ## Gallery
 
@@ -44,8 +42,13 @@ Backlinks: linked mentions in the right sidebar, each match shown in context.
 
 ## Installation
 
-Not yet in the community directory. To install manually, copy `manifest.json` and
-`theme.css` into `<vault>/.obsidian/themes/Newsprint/`, then pick **Newsprint** in
+Newsprint is in the Obsidian community theme directory. In Obsidian, open
+**Settings → Appearance → Themes → Manage**, search for **Newsprint**, then choose
+**Install and use**.
+
+To install manually instead, copy `manifest.json` and `theme.css` from the
+[latest release](https://github.com/ibehren1/obsidian-newsprint-theme/releases/latest)
+into `<vault>/.obsidian/themes/Newsprint/`, then pick **Newsprint** in
 **Settings → Appearance → Themes**.
 
 ## Style Settings
@@ -103,10 +106,10 @@ Measured against the page at the default ink lightness:
 | nav item on chrome | 40 | 8.6:1 |
 | nav hover on chrome | 00 | 15.9:1 |
 
-The palette values are ported from the `newspaper` appearance of another project.
-That project's original token block is kept at
-[`reference/newspaper-palette.css`](reference/newspaper-palette.css) for the
-reasoning behind each value.
+The palette values are ported from the flat monochrome appearance of another
+project. That project's original token block is kept in
+[the reference palette](reference/newspaper-palette.css) for the reasoning behind
+each value.
 
 ## Development
 

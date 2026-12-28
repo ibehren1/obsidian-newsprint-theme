@@ -1,6 +1,6 @@
 // Variables
 @use 'themes/theme-light';
-@use 'themes/theme-dark';
+@use 'themes/light-only';
 
 // Overrides for default obsidian styles
 @use 'app/backgrounds';
@@ -51,7 +51,7 @@
 @use 'plugins/file-color';
 @use 'plugins/style-settings';
 
-// The Newsprint scheme is loaded last so it is emitted after every `.theme-light`
-// rule it remaps. It also outranks them on specificity, so this is belt and
+// The Newsprint scheme is loaded last so it is emitted after every scheme rule
+// it remaps. It also outranks them on specificity, so this is belt and
 // braces rather than the mechanism.
 @use 'themes/theme-newsprint';

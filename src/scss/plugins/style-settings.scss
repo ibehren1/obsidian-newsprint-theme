@@ -1,17 +1,7 @@
-.theme-light {
+:is(.theme-light, .theme-dark) {
   .style-settings-container[data-level="2"] {
     background:var(--color-base-25);
     border:1px solid var(--color-base-30);
-    border-radius:5px;
-    padding:10px 20px;
-    margin:2px 0 2px -20px;
-  }
-}
-
-.theme-dark {
-  .style-settings-container[data-level="2"] {
-    background:var(--color-base-110);
-    border:1px solid var(--color-base-100);
     border-radius:5px;
     padding:10px 20px;
     margin:2px 0 2px -20px;
